@@ -2,7 +2,7 @@
 
 Log-On, a OMGPop inspired site, is a place for users to log on with friends and play games online.
 
-## 1. New account creation, log in, log out, and guest/demo login
+## New account creation, log in, log out, and guest/demo login
 
 - Users can sign up, log in, and log out.
 - Users can use a demo log in to try the site.
