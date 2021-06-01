@@ -17,7 +17,7 @@
 
 ## Search
 
-* A logged in user will have games added to 
+* A logged in user can search through users or friends on the site 
 
   * `POST /api/search/`
   * `POST /api/search/friends`
