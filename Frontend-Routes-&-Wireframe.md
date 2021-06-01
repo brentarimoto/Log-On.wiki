@@ -32,4 +32,11 @@
 
 
 # Wireframe
+![Splash](https://github.com/brentarimoto/Log-On/blob/main/wiki/Wireframes/Log-On-_%20(Logged%20Out).png)
+![Login/Signup](https://github.com/brentarimoto/Log-On/blob/main/wiki/Wireframes/Log-On-Log%20On_Signup%20Modal.png)
+![Home](https://github.com/brentarimoto/Log-On/blob/main/wiki/Wireframes/Log-On-_%20(Logged%20On).png)
+![Friends](https://github.com/brentarimoto/Log-On/blob/main/wiki/Wireframes/Log-On-Friends.png)
+![User Profile](https://github.com/brentarimoto/Log-On/blob/main/wiki/Wireframes/Log-On-User%20Modal.png)
+![Messages](https://github.com/brentarimoto/Log-On/blob/main/wiki/Wireframes/Log-On-Messages.png)
+![Game](https://github.com/brentarimoto/Log-On/blob/main/wiki/Wireframes/Log-On-Gamepage.png)
 
