@@ -1,6 +1,6 @@
 ## Welcome to the Log-On wiki!
 
-Woof Woof is a web application clone based on OMGPop using Javascript, Flask, React, Redux and PostgresSQL.
+Log-On is a web application clone based on OMGPop using Javascript, Flask, React, Redux and PostgresSQL.
 
 
 ### [MVP-Feature-List](https://github.com/brentarimoto/Log-On/wiki/MVP-Features-List)
