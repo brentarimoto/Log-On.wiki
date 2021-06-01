@@ -4,7 +4,7 @@
 ### This page displays a splash page
 - GET /
 
-## `(modal) Login/Signup` (Logged Out)
+## `(modal) Login/Signup`
 ### This modal displays the login and signup forms
 - POST 
 
