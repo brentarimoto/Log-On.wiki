@@ -23,7 +23,6 @@ Log-On, a OMGPop inspired site, is a place for users to log on with friends and 
 
 ## Game
 - Users can join a game room and play with friends in real time
-- Users can restart games if they want
 
 ## Hosting on Heroku
 
