@@ -8,8 +8,6 @@ Log-On, a OMGPop inspired site, is a place for users to log on with friends and 
 - Users can use a demo log in to try the site.
 - Logged out users will only have access to the splash page
 
-## Hosting on Heroku
-
 ## Friends
 - Users can friend other users on the platform
 - Users can unfriend existing friends
@@ -18,6 +16,8 @@ Log-On, a OMGPop inspired site, is a place for users to log on with friends and 
 ## Live Chat/Messages
 - Users should be able to send, receive and view messages in real-time to friends
 - During an active game, users can talk with others playing the game
+
+## Hosting on Heroku
 
 ## Production README
 - Brief explanation of what the app is and does.
