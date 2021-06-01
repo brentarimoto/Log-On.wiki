@@ -37,6 +37,8 @@ Log-On, a OMGPop inspired site, is a place for users to log on with friends and 
 - Discussion of both challenges faced and the way the team solved them
 - Code snippets to highlight the best code
 
-## Bonus: Edit profile include email verification
-
 ## Bonus: Join game with non-friends through random matching
+
+## Bonus: Message notifications
+
+## Bonus: Edit profile include email verification
