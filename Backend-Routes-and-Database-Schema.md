@@ -36,5 +36,5 @@
   * `POST /api/game_patterns`
 
 # Database Schema
-
+![Schema](https://github.com/brentarimoto/Log-On/blob/main/wiki/Schema/Log-On%20Database%20Schema.png)
 
