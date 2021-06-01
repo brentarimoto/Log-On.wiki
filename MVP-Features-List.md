@@ -17,6 +17,14 @@ Log-On, a OMGPop inspired site, is a place for users to log on with friends and 
 - Users should be able to send, receive and view messages in real-time to friends
 - During an active game, users can talk with others playing the game
 
+## Search
+- Users can search for existing users in the database to friend
+- Users can search for existing games
+
+## Game
+- Users can join a game room and play with friends in real time
+- Users can restart games if they want
+
 ## Hosting on Heroku
 
 ## Production README
@@ -28,3 +36,7 @@ Log-On, a OMGPop inspired site, is a place for users to log on with friends and 
 - Discussion of two features that show off the team's technical abilities
 - Discussion of both challenges faced and the way the team solved them
 - Code snippets to highlight the best code
+
+## Bonus: Edit profile include email verification
+
+## Bonus: Join game with non-friends through random matching
