@@ -16,6 +16,11 @@
 ### This page displays a friends list page
 - `/friends`
 
+## `(modal) User`
+### This modal displays User Profile Information
+- GET
+- POST
+
 ## `/messages`
 ### This page displays existing messages between friends
 - `/messages/user_id`
