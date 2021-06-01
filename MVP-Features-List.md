@@ -15,7 +15,7 @@ Log-On, a OMGPop inspired site, is a place for users to log on with friends and 
 
 ## Live Chat/Messages
 - Users should be able to send, receive and view messages in real-time to friends
-- During an active game, users can talk with others playing the game
+- During an active game, users can message with others users in the same game
 
 ## Search
 - Users can search for existing users in the database to friend
