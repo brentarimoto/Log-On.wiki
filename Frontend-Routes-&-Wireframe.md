@@ -2,7 +2,7 @@
 
 ## `/` (Logged Out)
 ### This page displays a splash page
-- GET /
+- GET / (Splash)
 
 ## `(modal) Login/Signup`
 ### This modal displays the login and signup forms
@@ -10,7 +10,7 @@
 
 ## `/` (Logged On)
 ### This page displays a signup form.
-- GET /
+- GET / (Home)
 
 ## `/friends`
 ### This page displays a friends list page
@@ -26,8 +26,9 @@
 - `/messages/user_id`
 
 ## `/games`
-### This page displays the game page
-- `/games/game_id`
+### This page displays the game
+- `/games/game_id/home`
+- `/games/game_id/room_id`
 
 
 
