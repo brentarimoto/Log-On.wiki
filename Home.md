@@ -1,6 +1,6 @@
 ## Welcome to the Log-On wiki!
 
-[Log On](https://woofwoof-app.herokuapp.com/) is a web application clone based on OMGPOP and [Facebook](https://www.slack.com) using Javascript, Flask, React, Redux and PostgresSQL.
+[Log On](https://woofwoof-app.herokuapp.com/) is a web application clone based on OMGPOP and [Facebook](https://www.facebook.com/) using Javascript, Flask, React, Redux and PostgresSQL.
 
 
 ### [MVP-Feature-List](https://github.com/brentarimoto/Log-On/wiki/MVP-Features-List)
