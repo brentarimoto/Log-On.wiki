@@ -1,6 +1,6 @@
 ## Welcome to the Log-On wiki!
 
-Log-On is a web application clone based on OMGPop using Javascript, Flask, React, Redux and PostgresSQL.
+Log-On is a web application clone based on OMGPOP and Facebook using Javascript, Flask, React, Redux and PostgresSQL.
 
 
 ### [MVP-Feature-List](https://github.com/brentarimoto/Log-On/wiki/MVP-Features-List)
